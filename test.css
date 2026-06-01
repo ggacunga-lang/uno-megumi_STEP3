@@ -1,0 +1,132 @@
+body{
+    font-family: "Yu Gothic", "Helvetica", sans-serif ;
+    background-color: #faf8f5;
+    color: #333;
+    line-height: 1.9;
+    margin: 0;
+    padding: 0;
+}
+
+main{
+    padding: 50px;
+}
+
+
+header{
+    padding: 50px;
+    background-color: #096b78;
+    color: white;
+    text-align: center;
+}
+
+nav ul{
+   list-style: none;
+   padding: 0;
+   font-weight: bold;
+   display: flex;
+   justify-content: center;
+   gap: 40px;
+}
+
+nav a{
+    text-decoration: none;
+    color: #faf8f5;
+}
+
+nav a:hover{
+    color: #070068;
+}
+
+section{
+    padding: 50px;
+    text-align: center;
+}
+
+section h2{
+    display: inline-block;
+    border-bottom: 5px solid #80a2a6;
+    padding-bottom: 5px;
+}
+
+.menu-img{
+ 
+    border: 1px solid #ddddddc2; 
+    position: relative;
+    width: 200px;
+    border-radius: 4px;
+    overflow: hidden; 
+    margin: 10px 0;
+    transition: transform 0.3s, box-shadow 0.3s; 
+}
+
+.menu-img img {
+    width: 100%;
+    display: block;
+}
+
+.menu-text {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%); 
+    width: 100%;
+    color: #000000;
+    text-align: center;
+}
+
+.menu-img:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 10px rgba(0, 0, 0, 0.15);
+}
+.menu-list{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+input[type="text"],
+input[type="email"],
+textarea
+{
+    width: 100%; 
+    box-sizing: border-box; 
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+textarea {
+    height: 50px;
+}
+
+button{
+    width: 100%;
+    padding: 6px;
+    background-color: #096b78; 
+    color: white;
+    border: none;
+    border-radius: 4px;
+    margin-top: 16px;
+}
+
+button:hover {
+    background-color: #02235c;
+    cursor: pointer;
+}
+
+
+footer{
+    background-color: #096b78;
+    color: white;
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 10px;
+}
